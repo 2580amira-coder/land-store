@@ -8,7 +8,10 @@ from routes.admin import admin
 
 
 def create_app():
+    from config import Config
     app = Flask(__name__)
+
+    app.config.from_object(Config)
 
     app.register_blueprint(home)
     app.register_blueprint(auth)
