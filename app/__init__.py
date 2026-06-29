@@ -5,7 +5,7 @@ from app.extensions import db, login_manager, migrate
 
 # مدل‌ها
 import app.models
-import app.auth_loader
+import app.login_manager
 
 # بلوپرینت‌ها
 from app.routes.home import home
