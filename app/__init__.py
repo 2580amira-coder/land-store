@@ -1,10 +1,11 @@
 from flask import Flask
 
 from config import Config
-from app.extensions import db, migrate
+from app.extensions import db, login_manager, migrate
 
 # مدل‌ها
 import app.models
+import app.auth_loader
 
 # بلوپرینت‌ها
 from app.routes.home import home
@@ -21,6 +22,9 @@ def create_app():
 
     db.init_app(app)
     migrate.init_app(app, db)
+    login_manager.init_app(app)
+    login_manager.login_view = "auth.login"
+    
 
     app.register_blueprint(home)
     app.register_blueprint(auth)
