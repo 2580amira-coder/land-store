@@ -1,0 +1,64 @@
+.loader{
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+
+    background: #fff;
+
+    z-index: 9999999;
+
+    overflow: hidden;
+}
+
+.loader:not(.show){
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.loader-content{
+
+    text-align:center;
+
+}
+
+.loader-cart img{
+
+    width:90px;
+
+    user-select:none;
+
+    animation:float 2s ease-in-out infinite;
+
+}
+
+.loader-content h5{
+
+    margin-top:18px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.loader-content p{
+
+    margin-top:6px;
+
+    color:#777;
+
+    font-size:15px;
+
+}

@@ -5,7 +5,7 @@ from app.extensions import db, login_manager, migrate
 
 # مدل‌ها
 import app.models
-import app.login_manager
+import app.auth_loader
 
 # بلوپرینت‌ها
 from app.routes.home import home
@@ -22,6 +22,10 @@ def create_app():
 
     db.init_app(app)
     migrate.init_app(app, db)
+
+    print(login_manager)
+    print(type(login_manager))
+
     login_manager.init_app(app)
     login_manager.login_view = "auth.login"
     
